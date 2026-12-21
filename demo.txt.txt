@@ -1,3 +1,10 @@
 Swammimay Collection is an e-commerce saree website
 where customers can explore and purchase different
 types of sarees online.
+
+New Feature: Saree Collection
+
+The Swammimay Collection website provides different
+types of sarees, including traditional, designer,
+silk and party-wear sarees.
+
